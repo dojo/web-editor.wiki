@@ -2,7 +2,7 @@ The current published packages of [`monaco-editor`](https://github.com/Microsoft
 
 Before you start, you will need both `git` and `npm` available on the command line.
 
-# Installing `monaco-editor` and `monaco-typescript`
+## Installing `monaco-editor` and `monaco-typescript`
 
 You will need local copies of the repos:
 
@@ -22,7 +22,7 @@ $ cd ../monaco-editor
 $ npm install
 ```
 
-# Updating `monaco-typescript`
+## Updating `monaco-typescript`
 
 In the root of `monaco-typescript` you will need to edit the `package.json` with the version of TypeScript you
 want.  It is best to keep this version pinned to a particular version.  Subsequently you should do another `npm install` to ensure the version gets installed.
@@ -48,7 +48,7 @@ At this point, you will need to make this version of `monaco-typescript` availab
 $ npm link
 ```
 
-# Updating `monaco-editor`
+## Updating `monaco-editor`
 
 From the root of `monaco-editor` you will need to install the updated `monaco-typescript`:
 
@@ -68,7 +68,7 @@ And again, make this available for `web-editor`:
 $ npm link
 ```
 
-# Using with `web-editor`
+## Using with `web-editor`
 
 With the _custom_ version of `monaco-editor` available, it needs to be installed from the root of `web-editor`:
 
